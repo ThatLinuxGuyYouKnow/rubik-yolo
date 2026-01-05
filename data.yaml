@@ -1,0 +1,14 @@
+
+path: .         
+train: train/images
+val: val/images
+nc: 8
+names:
+  - Blue
+  - Green
+  - Orange
+  - Red
+  - White
+  - Yellow
+  - cube face
+  - side_face
