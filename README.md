@@ -1,6 +1,6 @@
 # You Only Rotate Once (YORO)
 
-[Sample 1](sample_output.png) | [Sample 2](sample_output_2.png)
+![Sample 1](sample_output.png) | ![Sample 2](sample_output_2.png)
 
 **YORO** is a **YOLOv8-nano** model fine-tuned on a self-curated, diverse Rubik’s Cube image dataset, with annotations created using **Label Studio**.  
 The model is designed to robustly detect cube colors and faces across varying orientations and lighting conditions.
@@ -23,7 +23,7 @@ A maximum of **7 classes** can be detected per image(although theres a redundant
 
 Some images in the dataset contain **non-linearly oriented bounding boxes**, which required the use of an **Oriented Bounding Box (OBB)** model rather than standard axis-aligned detection.
 
-[Labelling Example](label_example.png)
+![Labelling Example](label_example.png)
 
 ---
 
@@ -39,7 +39,7 @@ Despite limited hardware resources, the model achieved strong performance:
 > The validation set is extremely limited (**5 images**) and shares very similar scenery with the training data.  
 > As a result, the reported metrics should be interpreted with caution.
 
-[Evaluation Scores](labels.jpg)
+![Evaluation Scores](labels.jpg)
 
 ---
 
